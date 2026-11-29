@@ -1,6 +1,6 @@
 // URL de la Aplicacion Web Angular desplegada en Vercel
 // Actualiza esta constante cuando conectes tu dominio final en Vercel:
-const APP_URL = 'https://textilclear-frontend.vercel.app';
+const APP_URL = 'https://textilclear.vercel.app';
 const USD_RATE = 3.73;
 
 let currentLang = 'es';
